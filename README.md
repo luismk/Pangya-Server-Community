@@ -62,7 +62,7 @@ Se este projeto te ajudou, considere fazer uma doação para manter o desenvolvi
 
 <div align="center">
 
-[![PayPal](https://img.shields.io/badge/PayPal-Apoiar%20Projeto-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=8QDX3E6W458FL&currency_code=BRL&item_name=Apoio+PangYa+Fun)
+ <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/179eba40-077a-4564-a880-4c380a1adcb2" />
 
 </div>
 
